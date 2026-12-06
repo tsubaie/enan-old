@@ -9,9 +9,12 @@
   Tasks, meeting notes, committees, KPIs and the people who own them, on your own server.
 </p>
 
+> [!WARNING]
+> **This project is discontinued.** It is no longer maintained: no new features, fixes or security updates, and issues and pull requests are not monitored. The code stays here for reference only. Do not use it in production.
+
 <p align="center">
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-12241b?style=flat-square&labelColor=1f2a24"></a>
-  <a href="#status-and-roadmap"><img alt="Status: development preview" src="https://img.shields.io/badge/status-development%20preview-9ad8b4?style=flat-square&labelColor=1f2a24"></a>
+  <a href="#status-and-roadmap"><img alt="Status: discontinued" src="https://img.shields.io/badge/status-discontinued-b54a3c?style=flat-square&labelColor=1f2a24"></a>
   <a href="#quick-start"><img alt="Self-hosted" src="https://img.shields.io/badge/self--hosted-yes-12241b?style=flat-square&labelColor=1f2a24"></a>
   <a href="#quick-start"><img alt="Docker: one container" src="https://img.shields.io/badge/docker-one%20container-12241b?style=flat-square&logo=docker&logoColor=white&labelColor=1f2a24"></a>
   <img alt="Languages: English and Arabic" src="https://img.shields.io/badge/language-English%20%C2%B7%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-12241b?style=flat-square&labelColor=1f2a24">
@@ -369,7 +372,8 @@ If you are a person or an AI agent working on the code, start with [`AGENTS.md`]
 
 ## Status and roadmap
 
-This is a development preview. It has no version number yet and no supported release. Data formats and screens may still change, so keep backups.
+**Discontinued.** Development has stopped and this repository is kept for reference only. It never reached a supported release. The roadmap below records what was planned and will not be built here.
+
 
 **Coming:** Meetings (agenda, attendees, documents and minutes), Initiatives (deliverables and progress), links between records (a KPI and the meeting that discussed it, say), and the AI meeting briefs described above.
 
